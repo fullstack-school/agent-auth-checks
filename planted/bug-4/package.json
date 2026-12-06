@@ -1,0 +1,6 @@
+{
+  "name": "planted-bug-4",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "PLANT=4 node ../../src/reference/server.ts" }
+}

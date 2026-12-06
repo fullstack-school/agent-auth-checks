@@ -1,0 +1,28 @@
+{
+  "name": "agent-auth-checks",
+  "private": true,
+  "type": "module",
+  "description": "Five attacks to run on a sign-up and login API before you ship it, and the eight servers coding agents wrote that they ran against.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "attack": "node src/cli.ts",
+    "bench-hash": "node src/bench-hash.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "bcryptjs": "^3.0.3",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "jose": "^6.3.0"
+  }
+}
