@@ -17,10 +17,10 @@
     "bench-hash": "node src/bench-hash.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@types/node": "24.19.4",
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
     "bcryptjs": "^3.0.3",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "jose": "^6.3.0"
